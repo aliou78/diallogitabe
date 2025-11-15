@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamadou Aliou DIALLO - Portfolio Développeur Full Stack</title>
+    <meta name="description" content="Portfolio de Mamadou Aliou DIALLO, développeur Full Stack basé à Diamniadio, Sénégal. Découvrez mes projets, compétences et contactez-moi.">
+
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/skills.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Portfolio</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Accueil</a>
+                <a href="#profile" class="nav-link">Profil</a>
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#skills" class="nav-link">Compétences</a>
+                <a href="#projects" class="nav-link">Projets</a>
+                <a href="#cv" class="nav-link">CV</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Basculer le thème">
+                <i class="fas fa-sun theme-icon-light"></i>
+                <i class="fas fa-moon theme-icon-dark"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="typing-text">Bonjour, je suis</span>
+                        <span class="name-highlight">Mamadou Aliou DIALLO</span>
+                        <span class="typing-text">Développeur Full Stack</span>
+                    </h1>
+                    <p class="hero-description">
+                        Développeur Full Stack basé à Diamniadio, Sénégal. Actuellement en stage chez M6 Informatique sur le projet Sénégal Académie Digitale, je crée des solutions innovantes et performantes pour l'éducation numérique.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Me contacter</a>
+                        <a href="#projects" class="btn btn-secondary">Voir mes projets</a>
+                        <a href="assets/cv/CV_Mamadou_Aliou_DIALLO.pdf" class="btn btn-secondary" download>Télécharger CV</a>
+                    </div>
+                    <div class="hero-social">
+                        <a href="https://github.com/Aliou78" class="social-link" aria-label="GitHub" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:diallomamadoualiou7875@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="portfolio/assets/images/profile.jpg" alt="Mamadou Aliou DIALLO" class="profile-img">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Profil -->
+    <section id="profile" class="profile">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mon Profil</h2>
+                <p class="section-subtitle">Découvrez qui je suis et mon parcours</p>
+            </div>
+            <div class="profile-content">
+                <div class="profile-image">
+                    <div class="image-wrapper">
+                        <img src="portfolio/assets/images/profile.jpg" alt="Mamadou Aliou DIALLO" class="profile-img">
+                        <div class="image-bg"></div>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h3>Mamadou Aliou DIALLO</h3>
+                    <p class="profile-title">Développeur Full Stack</p>
+                    <p class="profile-location">
+                        <i class="fas fa-map-marker-alt"></i> Diamniadio, Sénégal
+                    </p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Années d'expérience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projets réalisés</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Satisfaction client</span>
+                        </div>
+                    </div>
+                    <div class="profile-description">
+                        <p>
+                            Développeur Full Stack passionné par les technologies web et mobile. Actuellement en stage chez M6 Informatique sur le projet Sénégal Académie Digitale, je me spécialise dans la création d'applications modernes et performantes pour l'éducation numérique.
+                        </p>
+                        <p>
+                            Mon expertise couvre le développement front-end (HTML5, CSS3, JavaScript, React, Angular), back-end (Node.js, Python, Django), mobile (Flutter), et mes spécialisations incluent le Marketing Digital et la Gestion Relation Client.
+                        </p>
+                    </div>
+                    <div class="profile-social">
+                        <a href="https://github.com/Aliou78" class="social-link" aria-label="GitHub" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:diallomamadoualiou7875@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">À propos de moi</h2>
+                <p class="section-subtitle">Découvrez mon parcours et ma passion</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="assets/images/about.svg" alt="À propos" class="about-img">
+                        <div class="image-bg"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Mon parcours</h3>
+                    <p>
+                        Développeur Full Stack passionné par les technologies web et mobile. Actuellement en stage chez M6 Informatique sur le projet Sénégal Académie Digitale, je me spécialise dans la création d'applications modernes et performantes pour l'éducation numérique.
+                    </p>
+                    <p>
+                        Mon expertise couvre le développement front-end (HTML5, CSS3, JavaScript, React, Angular), back-end (Node.js, Python, Django), mobile (Flutter), et mes spécialisations incluent le Marketing Digital et la Gestion Relation Client. Je suis également familier
+                        avec les bases de données PostgreSQL, le cloud computing et les bonnes pratiques de développement.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projets réalisés</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Années d'expérience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Satisfaction client</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes compétences</h2>
+                <p class="section-subtitle">Technologies et outils que je maîtrise</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-js-square"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-react"></i>
+                                <span>React</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-angular"></i>
+                                <span>Angular</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-node-js"></i>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-python"></i>
+                                <span>Django</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-python"></i>
+                                <span>Django</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-database"></i>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Spécialisations</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Marketing Digital</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-users"></i>
+                                <span>Gestion Relation Client</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-android"></i>
+                                <span>Flutter</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-git-alt"></i>
+                                <span>Git</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mes projets</h2>
+                <p class="section-subtitle">Découvrez quelques-unes de mes réalisations</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/project1.svg" alt="Sénégal Académie Digitale">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="Voir le projet">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sénégal Académie Digitale</h3>
+                        <p>Plateforme éducative numérique développée chez M6 Informatique pour l'enseignement et l'apprentissage en ligne au Sénégal.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/project2.svg" alt="Task Management App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="Voir le projet">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Application de Gestion de Tâches</h3>
+                        <p>Interface intuitive pour organiser et suivre les projets en équipe.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/project3.svg" alt="Mobile Weather App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="Voir le projet">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Application Météo Mobile</h3>
+                        <p>App mobile cross-platform avec géolocalisation et prévisions détaillées.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">API REST</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/project4.svg" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="Voir le projet">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="Code source">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Personnel</h3>
+                        <p>Site web responsive avec animations et formulaire de contact fonctionnel.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section CV -->
+    <section id="cv" class="cv">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mon CV</h2>
+                <p class="section-subtitle">Téléchargez mon curriculum vitae</p>
+            </div>
+            <div class="cv-content">
+                <div class="cv-preview">
+                    <div class="cv-card">
+                        <div class="cv-header">
+                            <img src="portfolio/assets/images/profile.jpg" alt="Mamadou Aliou DIALLO" class="cv-photo">
+                            <div class="cv-info">
+                                <h3>Mamadou Aliou DIALLO</h3>
+                                <p class="cv-title">Développeur Full Stack</p>
+                                <p class="cv-location">Diamniadio, Sénégal</p>
+                            </div>
+                        </div>
+                        <div class="cv-body">
+                            <div class="cv-section">
+                                <h4>Compétences Techniques</h4>
+                                <ul>
+                                    <li>Frontend: HTML5, CSS3, JavaScript, React, Angular</li>
+                                    <li>Backend: Node.js, Python, Django</li>
+                                    <li>Mobile: Flutter</li>
+                                    <li>Bases de données: PostgreSQL</li>
+                                    <li>Spécialisations: Marketing Digital, Gestion Relation Client</li>
+                                    <li>Outils: Git, Docker, AWS</li>
+                                </ul>
+                            </div>
+                            <div class="cv-section">
+                                <h4>Expérience Professionnelle</h4>
+                                <div class="cv-item">
+                                    <h5>Stagiaire Développeur Full Stack - M6 Informatique</h5>
+                                    <p class="cv-period">2024 - Présent</p>
+                                    <p>Stage sur le projet Sénégal Académie Digitale - Développement d'applications web et mobile pour l'éducation numérique</p>
+                                </div>
+                                <div class="cv-item">
+                                    <h5>Développeur Full Stack</h5>
+                                    <p class="cv-period">2020 - 2024</p>
+                                    <p>Développement d'applications web et mobile</p>
+                                </div>
+                            </div>
+                            <div class="cv-section">
+                                <h4>Formation</h4>
+                                <div class="cv-item">
+                                    <h5>Développement Web</h5>
+                                    <p class="cv-period">2018 - 2020</p>
+                                    <p>Formation en développement web et mobile</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cv-actions">
+                    <a href="assets/cv/CV_Mamadou_Aliou_DIALLO.pdf" class="btn btn-primary btn-cv" download>
+                        <i class="fas fa-download"></i> Télécharger CV PDF
+                    </a>
+                    <a href="cv.html" class="btn btn-secondary btn-cv" target="_blank">
+                        <i class="fas fa-eye"></i> Voir CV en ligne
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contactez-moi</h2>
+                <p class="section-subtitle">N'hésitez pas à me contacter pour discuter de votre projet</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>diallomamadoualiou7875@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+221 78 427 09 60</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Diamniadio, Sénégal</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://github.com/Aliou78" class="social-link" aria-label="GitHub" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-header">
+                        <h4>Envoyez-moi un message</h4>
+                        <p>Je répondrai dans les plus brefs délais</p>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">
+                                <i class="fas fa-user"></i>
+                                Nom complet
+                            </label>
+                            <input type="text" id="name" name="name" placeholder="Votre nom complet" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                Email
+                            </label>
+                            <input type="email" id="email" name="email" placeholder="votre.email@exemple.com" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">
+                            <i class="fas fa-tag"></i>
+                            Sujet
+                        </label>
+                        <input type="text" id="subject" name="subject" placeholder="Objet de votre message" required>
+                        <span class="error-message" id="subject-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">
+                            <i class="fas fa-comment"></i>
+                            Message
+                        </label>
+                        <textarea id="message" name="message" rows="6" placeholder="Décrivez votre projet ou votre demande..." required></textarea>
+                        <span class="error-message" id="message-error"></span>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span class="btn-text">
+                                <i class="fas fa-paper-plane"></i>
+                                Envoyer le message
+                            </span>
+                            <span class="btn-loading">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                Envoi en cours...
+                            </span>
+                        </button>
+                        <button type="reset" class="btn btn-secondary">
+                            <i class="fas fa-undo"></i>
+                            Effacer
+                        </button>
+                    </div>
+
+                    <div class="form-message" id="form-message"></div>
+
+                    <div class="form-info">
+                        <p><i class="fas fa-info-circle"></i> Votre message sera envoyé directement à mon adresse email</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Mamadou Aliou DIALLO</h3>
+                    <p>Développeur Full Stack passionné par l'innovation et les nouvelles technologies.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#skills">Compétences</a></li>
+                        <li><a href="#projects">Projets</a></li>
+                        <li><a href="#cv">CV</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Réseaux sociaux</h4>
+                    <div class="social-links">
+                        <a href="https://github.com/Aliou78" class="social-link" aria-label="GitHub" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="mailto:diallomamadoualiou7875@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mamadou Aliou DIALLO. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="emailjs-config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/hero.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/cv.js"></script>
+</body>
+
+</html>

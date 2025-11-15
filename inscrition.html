@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page d'inscription</title>
+  <style>
+   :root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --brand: #2563eb;
+  --brand-2: #60a5fa;
+  --ok: #10b981;
+  --err: #ef4444;
+  --ring: rgba(37,99,235,0.35);
+  --radius: 12px;
+  --shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
+
+/* ====== Navbar ====== */
+nav {
+  background: #0b1120;
+  padding: 12px 20px;
+}
+.nav-wrap {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: auto;
+  align-items: center;
+}
+.brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* ====== Container ====== */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+.card {
+  background: var(--card);
+  padding: 24px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ====== Form ====== */
+.row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.field {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+}
+label {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(148,163,184,.3);
+  background: #0f172a;
+  color: var(--text);
+}
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--ring);
+}
+.help {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.error {
+  font-size: 0.85rem;
+  color: var(--err);
+}
+.radio-group, .checks {
+  display: flex;
+  gap: 12px;
+}
+.preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+.preview img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.range-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.range-bubble {
+  background: var(--brand);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+button[type="submit"] {
+  background: var(--brand);
+  color: white;
+}
+button[type="submit"]:hover {
+  background: var(--brand-2);
+  color: black;
+}
+button[type="reset"] {
+  background: #334155;
+  color: white;
+}
+#formMsg {
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+    </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-wrap">
+      <div class="brand">Ma Boutique</div>
+    </div>
+  </nav>
+  <main class="container">
+    <h1>Formulaire d'inscription</h1>
+    <section class="card">
+      <form id="signupForm" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="prenom">Prénom et nom</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Exemple : Aliou Diallo" required minlength="3" />
+            <div class="help">Au moins 3 caractères.</div>
+            <div class="error" data-error-for="prenom"></div>
+          </div>
+          <div class="field">
+            <label for="email">Adresse e‑mail</label>
+            <input type="email" id="email" name="email" placeholder="ma.diallo5@isepat.edu.sn" required />
+            <div class="error" data-error-for="email"></div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="num">Numéro de téléphone</label>
+            <input type="tel" id="num" name="num" inputmode="numeric" placeholder="784270960" pattern="^[0-9]{9}$" required />
+            <div class="help">9 chiffres (ex. 784270960).</div>
+            <div class="error" data-error-for="num"></div>
+          </div>
+          <div class="field">
+            <label for="date">Date de naissance</label>
+            <input type="date" id="date" name="date" required />
+            <div class="error" data-error-for="date"></div>
+          </div>
+          <div class="field">
+            <label for="heure">Heure de naissance</label>
+            <input type="time" id="heure" name="heure" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label>Genre</label>
+            <div class="radio-group" role="radiogroup" aria-labelledby="genre">
+              <label><input type="radio" name="genre" value="homme" required /> Homme</label>
+              <label><input type="radio" name="genre" value="femme" /> Femme</label>
+              <label><input type="radio" name="genre" value="autre" /> Autre</label>
+            </div>
+            <div class="error" data-error-for="genre"></div>
+          </div>
+          <div class="field">
+            <label>Centres d'intérêts</label>
+            <div class="checks">
+              <label><input type="checkbox" name="interets" value="parfumerie" /> Parfumerie</label>
+              <label><input type="checkbox" name="interets" value="mode" /> Mode</label>
+              <label><input type="checkbox" name="interets" value="beaute" /> Beauté</label>
+              <label><input type="checkbox" name="interets" value="soins" /> Soins</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="choixorientation">Catégorie souhaitée</label>
+            <select id="choixorientation" name="choixorientation" required>
+              <option value="" selected disabled>Choisir…</option>
+              <option value="infos">Tous Informations</option>
+              <option value="tendance">Tendance</option>
+              <option value="hautdegamme">Haut de gamme</option>
+            </select>
+            <div class="error" data-error-for="choixorientation"></div>
+          </div>
+          <div class="field">
+            <label for="photo">Photo de profil</label>
+            <input type="file" id="photo" name="photo" accept="image/*" />
+            <div class="help">PNG/JPG ≤ 5 Mo.</div>
+            <div id="photoPreview" class="preview" hidden>
+              <img id="photoImg" alt="Aperçu photo" />
+              <div>
+                <div id="photoName"></div>
+                <div id="photoSize" class="help"></div>
+              </div>
+            </div>
+            <div class="error" data-error-for="photo"></div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="range">Intervalle haut de gamme (FCFA)</label>
+            <div class="range-wrap">
+              <input type="range" id="range" name="range" min="78000" max="200000" step="1000" value="120000" />
+              <span class="range-bubble" id="rangeBubble">120 000</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="couleur">Couleur de peau</label>
+            <input type="color" id="couleur" name="couleur" value="#ba8c63" />
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit">S'inscrire</button>
+          <button type="reset" id="resetBtn" title="Effacer le formulaire">Réinitialiser</button>
+        </div>
+        <div id="formMsg" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("signupForm");
+  const formMsg = document.getElementById("formMsg");
+
+  // Range dynamique
+  const range = document.getElementById("range");
+  const bubble = document.getElementById("rangeBubble");
+  range.addEventListener("input", () => {
+    bubble.textContent = new Intl.NumberFormat("fr-FR").format(range.value);
+  });
+
+  // Aperçu photo
+  const photoInput = document.getElementById("photo");
+  const preview = document.getElementById("photoPreview");
+  const photoImg = document.getElementById("photoImg");
+  const photoName = document.getElementById("photoName");
+  const photoSize = document.getElementById("photoSize");
+
+  photoInput.addEventListener("change", () => {
+    const file = photoInput.files[0];
+    if (file) {
+      if (file.size > 5 * 1024 * 1024) {
+        showError("photo", "Fichier trop volumineux (>5 Mo).");
+        photoInput.value = "";
+        preview.hidden = true;
+        return;
+      }
+      photoImg.src = URL.createObjectURL(file);
+      photoName.textContent = file.name;
+      photoSize.textContent = (file.size / 1024).toFixed(1) + " Ko";
+      preview.hidden = false;
+      clearError("photo");
+    }
+  });
+
+  // Validation formulaire
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    let valid = true;
+
+    if (form.prenom.value.trim().length < 3) {
+      showError("prenom", "Min. 3 caractères");
+      valid = false;
+    } else clearError("prenom");
+
+    if (!form.email.validity.valid) {
+      showError("email", "Email invalide");
+      valid = false;
+    } else clearError("email");
+
+    if (!/^[0-9]{9}$/.test(form.num.value)) {
+      showError("num", "9 chiffres requis");
+      valid = false;
+    } else clearError("num");
+
+    if (!form.date.value) {
+      showError("date", "Date obligatoire");
+      valid = false;
+    } else clearError("date");
+
+    if (!form.querySelector("input[name='genre']:checked")) {
+      showError("genre", "Choisir un genre");
+      valid = false;
+    } else clearError("genre");
+
+    if (!form.choixorientation.value) {
+      showError("choixorientation", "Choisir une catégorie");
+      valid = false;
+    } else clearError("choixorientation");
+
+    if (valid) {
+      formMsg.style.color = "var(--ok)";
+      formMsg.textContent = "✅ Inscription réussie !";
+      form.reset();
+      preview.hidden = true;
+      bubble.textContent = "120 000";
+    } else {
+      formMsg.style.color = "var(--err)";
+      formMsg.textContent = "❌ Corrigez les erreurs.";
+    }
+  });
+
+  // Reset
+  document.getElementById("resetBtn").addEventListener("click", () => {
+    document.querySelectorAll(".error").forEach(e => e.textContent = "");
+    formMsg.textContent = "";
+    preview.hidden = true;
+    bubble.textContent = "120 000";
+  });
+
+  function showError(name, msg) {
+    document.querySelector(`[data-error-for="${name}"]`).textContent = msg;
+  }
+  function clearError(name) {
+    document.querySelector(`[data-error-for="${name}"]`).textContent = "";
+  }
+});
+</script>
+</body>
+</html>
+    
